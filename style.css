@@ -816,24 +816,33 @@ footer {
     font-size: 1rem;
     text-align: center;
   }
+ 
+   .informacoes-container {
+        flex-direction: column;
+        padding: 2rem 1rem;
+        gap: 1.5rem;
+        align-items: center; /* centraliza os artigos */
+    }
 
-  .informacoes-container {
-    flex-direction: column;
-    padding: 2rem 1rem;
-  }
+    .informacao-item {
+        width: 100%; /* garante que cada item use toda a largura disponível */
+        max-width: 300px; /* opcional: limita o tamanho pra não ficar gigante */
+        text-align: center;
+    }
 
-  .numero {
-    font-size: 4rem;
-  }
+    .numero {
+        font-size: 3rem;
+    }
 
-  .informacao-titulo {
-    font-size: 2rem;
-  }
+    .informacao-titulo {
+        font-size: 1.5rem;
+    }
 
-  .informacao-descricao {
-    font-size: 1rem;
-  }
-
+    .informacao-descricao {
+        font-size: 1rem;
+        word-wrap: break-word; /* força quebra de linha em palavras longas */
+    }
+    
   .titulo-produto {
     font-size: 2.5rem;
   }
@@ -913,7 +922,7 @@ footer {
     flex-direction: column;
     align-items: flex-start;
     gap: 20px;
-    height: auto; /* ajusta a altura */
+    height: auto; 
     padding: 0 2rem;
   }
 
@@ -929,16 +938,39 @@ footer {
 }
 
 @media screen and (max-width: 768px) {
+
+  #home_principal {  /* aqui o underscore correto */
+    padding: 0;
+    margin: 0;
+  }
+
+  .home-left {
+    margin: 0;
+    padding: 0;
+  }
+
   .home-left img {
-    height: 40vh;
+    width: 100%;
+    height: 50vh;
+    display: block; 
+    object-fit: cover; 
+  }
+
+  .home-overlay {
+    position: absolute; 
+    top: 72%;           
+    left: 50%;          
+    transform: translate(-50%, -50%); 
+    width: 90%;         
+    text-align: center; 
   }
 
   .texto-home h1 {
-    font-size: 2rem;
+    font-size: 4rem;
   }
 
   .texto-home h1 span {
-    font-size: 1.5rem;
+    font-size: 2rem;
   }
 
   .texto-home p {
@@ -946,7 +978,6 @@ footer {
   }
 
   .botao-principal-home {
-    padding: 0.8rem 1.5rem;
     font-size: 0.9rem;
   }
 
@@ -972,4 +1003,6 @@ footer {
   .cabecalho__navegacao--item a {
     font-size: 14px;
   }
+
 }
+
